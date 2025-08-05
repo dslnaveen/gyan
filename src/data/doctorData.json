@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Dr. Ayesha Khan",
+    "specialization": "Dermatologist",
+    "profileImage": "https://randomuser.me/api/portraits/women/44.jpg",
+    "availabilityStatus": "Available Today",
+    "schedule": [
+      {
+        "day": "Monday",
+        "slots": [
+          "10:00 AM",
+          "2:00 PM"
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "slots": [
+          "12:00 PM",
+          "4:00 PM"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Dr. Rahul Verma",
+    "specialization": "Cardiologist",
+    "profileImage": "https://randomuser.me/api/portraits/men/32.jpg",
+    "availabilityStatus": "Fully Booked",
+    "schedule": [
+      {
+        "day": "Tuesday",
+        "slots": []
+      },
+      {
+        "day": "Thursday",
+        "slots": []
+      }
+    ]
+  }
+]
